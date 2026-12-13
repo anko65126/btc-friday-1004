@@ -1,4 +1,4 @@
-"""Bitcoin Next Friday: one exact number, one concrete reason."""
+"""Bitcoin Next Friday: one exact number, one market reason."""
 
 import os
 
@@ -9,7 +9,7 @@ CALL = (
 )
 
 
-def main() -> None:
+def place_call() -> None:
     assert 1 <= len(CALL) <= 160, len(CALL)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
@@ -17,4 +17,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    place_call()
